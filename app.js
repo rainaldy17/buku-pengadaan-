@@ -133,4 +133,5 @@
   scrim.onclick = () => { toc.classList.remove('open'); scrim.classList.remove('show'); };
   window.addEventListener('hashchange', route);
   route();
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 })();
